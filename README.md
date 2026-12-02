@@ -346,7 +346,7 @@ There is always room to grow. Some possible future improvements include:
 <table align="center" width="85%">
   <tr>
     <td align="center" width="33%" valign="top">
-      <img src="screenshots/team/haze.jpg" width="145" alt="Haze Darel Albuñán">
+      <img src="screenshots/team/haze.jpg" width="145" alt="Haze Darel Albuñan">
       <br><br>
       <strong>Albuñan, Haze Darel L.</strong>
       <br>
@@ -368,7 +368,7 @@ There is always room to grow. Some possible future improvements include:
       </a>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="screenshots/team/steve.png" width="145" alt="Steve Nash Manalo">
+      <img src="screenshots/team/steve.jpg" width="145" alt="Steve Nash Manalo">
       <br><br>
       <strong>Manalo, Steve Nash E.</strong>
       <br>
