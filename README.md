@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="web/header-print.png" width="100%" alt="GastosKita - Make Every Peso Count">
+  <img src="web/header.gif" width="100%" alt="GastosKita - Make Every Peso Count">
 </p>
 
 <h1 align="center">GastosKita</h1>
